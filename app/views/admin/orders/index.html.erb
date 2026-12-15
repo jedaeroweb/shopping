@@ -1,0 +1,27 @@
+<% content_for :title, "주문 관리" %>
+
+<h1>주문 관리</h1>
+
+<% if @orders.empty? %>
+  <p>주문이 없습니다.</p>
+<% else %>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>주문번호</th><th>주문일시</th><th>주문자</th><th>받는 분</th><th class="number">금액</th><th>상태</th></tr>
+      </thead>
+      <tbody>
+        <% @orders.each do |order| %>
+          <tr>
+            <td><%= link_to "##{order.id}", admin_order_path(order) %></td>
+            <td><%= l order.created_at, format: :short %></td>
+            <td><%= order.user&.email_address || "탈퇴한 회원" %></td>
+            <td><%= order.recipient_name %></td>
+            <td class="number"><%= number_to_currency(order.total_price) %></td>
+            <td><%= t("order_statuses.#{order.status}") %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+<% end %>

@@ -1,0 +1,5 @@
+<% if product.image.attached? %>
+  <%= image_tag product.image.variant(variant), alt: product.name, class: "product-image", loading: "lazy" %>
+<% else %>
+  <span class="product-image no-image"><%= t(".none") %></span>
+<% end %>

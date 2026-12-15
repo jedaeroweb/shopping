@@ -1,0 +1,26 @@
+<% content_for :title, @product.name %>
+
+<article class="product-detail">
+  <%= render "products/image", product: @product, variant: :large %>
+  <%= link_to @product.product_category.name, products_path(product_category_id: @product.product_category) %>
+  <h1><%= @product.name %></h1>
+  <p class="price"><%= number_to_currency(@product.price) %></p>
+  <% if @product.sold_out? %>
+    <p class="sold-out"><%= t("products.product.sold_out") %></p>
+  <% else %>
+    <p><%= t(".stock", stock: number_with_delimiter(@product.stock)) %></p>
+    <% if authenticated? %>
+      <%= form_with scope: :cart_item, url: cart_items_path, class: "inline-form" do |f| %>
+        <%= f.hidden_field :product_id, value: @product.id %>
+        <%= f.label :quantity, CartItem.human_attribute_name(:quantity) %>
+        <%= f.number_field :quantity, value: 1, min: 1, max: @product.stock, required: true %>
+        <%= f.submit t(".add_to_cart") %>
+      <% end %>
+    <% else %>
+      <p><%= link_to t(".sign_in_to_buy"), new_session_path, class: "button" %></p>
+    <% end %>
+  <% end %>
+  <%= simple_format h(@product.description) %>
+</article>
+
+<%= link_to t(".back"), products_path %>

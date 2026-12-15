@@ -1,0 +1,8 @@
+<% content_for :subnav do %>
+  <nav class="categories" aria-label="관리자 메뉴">
+    <%= link_to "상품 관리", admin_products_path, aria: { current: ("page" if controller_name == "products") } %>
+    <%= link_to "카테고리 관리", admin_product_categories_path, aria: { current: ("page" if controller_name == "product_categories") } %>
+    <%= link_to "주문 관리", admin_orders_path, aria: { current: ("page" if controller_name == "orders") } %>
+  </nav>
+<% end %>
+<%= render template: "layouts/application" %>

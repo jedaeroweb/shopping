@@ -1,0 +1,165 @@
+ja:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "お名前"
+        email_address: "メールアドレス"
+        password: "パスワード"
+        password_confirmation: "パスワード(確認)"
+        password_challenge: "現在のパスワード"
+      cart_item:
+        quantity: "数量"
+      order:
+        recipient_name: "お届け先のお名前"
+        phone: "電話番号"
+        postal_code: "郵便番号"
+        address: "住所"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "在庫不足、または販売を終了した商品です。(現在の在庫: %{stock})"
+        order:
+          empty_cart: "カートは空です。"
+          not_orderable: "「%{name}」は在庫不足、または販売を終了しています。"
+          total_changed: "価格またはカートの内容が変更されました。金額をご確認のうえ、もう一度ご注文ください。"
+  order_statuses:
+    pending: "注文受付"
+    paid: "支払い完了"
+    shipped: "配送中"
+    delivered: "配送完了"
+    canceled: "キャンセル済み"
+  common:
+    rate_limited: "試行回数が多すぎます。しばらくしてからもう一度お試しください。"
+  header:
+    admin: "管理者"
+    cart: "カート (%{quantity})"
+    orders: "注文履歴"
+    account: "%{name}さん"
+    sign_in: "ログイン"
+    sign_up: "会員登録"
+    sign_out: "ログアウト"
+  footer:
+    privacy: "プライバシーポリシー"
+    change_theme: "テーマを変更"
+    change_language: "言語を選択"
+  products:
+    index:
+      title: "すべての商品"
+      categories: "商品カテゴリー"
+      all: "すべて"
+      empty: "商品がありません。"
+    product:
+      sold_out: "売り切れ"
+    image:
+      none: "画像なし"
+    show:
+      stock: "在庫: %{stock}"
+      add_to_cart: "カートに入れる"
+      sign_in_to_buy: "ログインして購入"
+      back: "一覧へ戻る"
+  cart_items:
+    create:
+      added: "カートに入れました。"
+    update:
+      updated: "数量を変更しました。"
+    destroy:
+      removed: "カートから削除しました。"
+  carts:
+    show:
+      title: "カート"
+      empty: "カートは空です。"
+      browse: "商品を見る"
+      image: "画像"
+      low_stock: "在庫不足 (残り%{stock})"
+      inactive: "販売終了"
+      quantity_of: "%{name}の数量"
+      update: "変更"
+      remove: "削除"
+      order: "注文する"
+      fix_items: "注文できない商品の数量を変更するか、削除してください。"
+  orders:
+    columns:
+      number: "注文番号"
+      date: "注文日"
+      product: "商品"
+      price: "価格"
+      quantity: "数量"
+      subtotal: "小計"
+      amount: "金額"
+      status: "状態"
+    total: "合計 %{amount}"
+    heading: "注文 #%{number}"
+    details:
+      ordered_at: "注文日時 %{time}"
+      shipping: "配送情報"
+    index:
+      title: "注文履歴"
+      empty: "注文履歴はありません。"
+      and_more: "%{name} 他%{others}件"
+    new:
+      title: "ご注文手続き"
+      submit: "注文する"
+      back_to_cart: "カートへ戻る"
+    show:
+      cancel: "注文をキャンセル"
+      cancel_confirm: "注文をキャンセルしますか？"
+      back: "注文履歴へ戻る"
+    create:
+      placed: "ご注文を受け付けました。"
+    cancel:
+      canceled: "ご注文をキャンセルしました。"
+      not_cancelable: "この注文はキャンセルできません。"
+  sessions:
+    new:
+      title: "ログイン"
+      forgot_password: "パスワードをお忘れですか？"
+    create:
+      signed_in: "ログインしました。"
+      invalid: "メールアドレスまたはパスワードが正しくありません。"
+    destroy:
+      signed_out: "ログアウトしました。"
+  registrations:
+    new:
+      title: "会員登録"
+    form:
+      password_hint: "6文字以上"
+      new_password: "新しいパスワード"
+      new_password_confirmation: "新しいパスワード(確認)"
+    edit:
+      title: "会員情報"
+      leave_blank: "変更しない場合は空欄のままにしてください"
+      challenge_hint: "確認のため"
+      submit: "保存"
+      delete_heading: "退会"
+      delete: "退会する"
+      delete_confirm: "本当に退会しますか？この操作は取り消せません。"
+    create:
+      welcome: "会員登録が完了しました。"
+    update:
+      updated: "会員情報を変更しました。"
+    destroy:
+      deleted: "退会しました。"
+  passwords:
+    new:
+      title: "パスワードの再設定"
+      submit: "再設定メールを送信"
+    edit:
+      title: "パスワードの再設定"
+      submit: "変更"
+    create:
+      sent: "ご登録のメールアドレスであれば、パスワード再設定のご案内を送信しました。"
+    update:
+      blank: "新しいパスワードを入力してください。"
+      changed: "パスワードを変更しました。もう一度ログインしてください。"
+    invalid_token: "再設定リンクが無効か、期限が切れています。"
+  passwords_mailer:
+    reset:
+      subject: "パスワード再設定のご案内"
+      link: "パスワードを再設定する"
+      note: "このリンクの有効期間は%{period}です。お心当たりがない場合は、このメールを無視してください。"

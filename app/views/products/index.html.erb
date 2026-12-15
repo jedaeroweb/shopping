@@ -1,0 +1,20 @@
+<% title = @product_category&.name || t(".title") %>
+<% content_for :title, title %>
+
+<nav class="categories" aria-label="<%= t(".categories") %>">
+  <%= link_to t(".all"), products_path, aria: { current: ("page" unless @product_category) } %>
+  <% @product_categories.each do |category| %>
+    <%= link_to category.name, products_path(product_category_id: category),
+          aria: { current: ("page" if category == @product_category) } %>
+  <% end %>
+</nav>
+
+<h1><%= title %></h1>
+
+<% if @products.any? %>
+  <div class="products">
+    <%= render @products %>
+  </div>
+<% else %>
+  <p><%= t(".empty") %></p>
+<% end %>

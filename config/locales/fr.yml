@@ -1,0 +1,165 @@
+fr:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "Nom"
+        email_address: "E-mail"
+        password: "Mot de passe"
+        password_confirmation: "Confirmation du mot de passe"
+        password_challenge: "Mot de passe actuel"
+      cart_item:
+        quantity: "Quantité"
+      order:
+        recipient_name: "Destinataire"
+        phone: "Téléphone"
+        postal_code: "Code postal"
+        address: "Adresse"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "Ce produit est en rupture de stock ou n'est plus en vente. (En stock : %{stock})"
+        order:
+          empty_cart: "Votre panier est vide."
+          not_orderable: "« %{name} » est en rupture de stock ou n'est plus en vente."
+          total_changed: "Les prix ou votre panier ont changé. Vérifiez le total et commandez à nouveau."
+  order_statuses:
+    pending: "Commande reçue"
+    paid: "Payée"
+    shipped: "Expédiée"
+    delivered: "Livrée"
+    canceled: "Annulée"
+  common:
+    rate_limited: "Trop de tentatives. Veuillez réessayer plus tard."
+  header:
+    admin: "Admin"
+    cart: "Panier (%{quantity})"
+    orders: "Commandes"
+    account: "%{name}"
+    sign_in: "Se connecter"
+    sign_up: "S'inscrire"
+    sign_out: "Se déconnecter"
+  footer:
+    privacy: "Politique de confidentialité"
+    change_theme: "Changer de thème"
+    change_language: "Choisir la langue"
+  products:
+    index:
+      title: "Tous les produits"
+      categories: "Catégories de produits"
+      all: "Tous"
+      empty: "Aucun produit."
+    product:
+      sold_out: "Épuisé"
+    image:
+      none: "Pas d'image"
+    show:
+      stock: "En stock : %{stock}"
+      add_to_cart: "Ajouter au panier"
+      sign_in_to_buy: "Se connecter pour acheter"
+      back: "Retour à la liste"
+  cart_items:
+    create:
+      added: "Ajouté au panier."
+    update:
+      updated: "Quantité mise à jour."
+    destroy:
+      removed: "Retiré du panier."
+  carts:
+    show:
+      title: "Panier"
+      empty: "Votre panier est vide."
+      browse: "Voir les produits"
+      image: "Image"
+      low_stock: "Stock insuffisant (reste : %{stock})"
+      inactive: "Plus en vente"
+      quantity_of: "Quantité de %{name}"
+      update: "Modifier"
+      remove: "Supprimer"
+      order: "Commander"
+      fix_items: "Modifiez la quantité des articles indisponibles ou supprimez-les."
+  orders:
+    columns:
+      number: "N° de commande"
+      date: "Date"
+      product: "Produit"
+      price: "Prix"
+      quantity: "Quantité"
+      subtotal: "Sous-total"
+      amount: "Montant"
+      status: "Statut"
+    total: "Total : %{amount}"
+    heading: "Commande n° %{number}"
+    details:
+      ordered_at: "Commandé le %{time}"
+      shipping: "Livraison"
+    index:
+      title: "Commandes"
+      empty: "Vous n'avez aucune commande."
+      and_more: "%{name} + %{others} autre(s)"
+    new:
+      title: "Commander"
+      submit: "Passer la commande"
+      back_to_cart: "Retour au panier"
+    show:
+      cancel: "Annuler la commande"
+      cancel_confirm: "Annuler cette commande ?"
+      back: "Retour aux commandes"
+    create:
+      placed: "Votre commande a été enregistrée."
+    cancel:
+      canceled: "Votre commande a été annulée."
+      not_cancelable: "Cette commande ne peut plus être annulée."
+  sessions:
+    new:
+      title: "Connexion"
+      forgot_password: "Mot de passe oublié ?"
+    create:
+      signed_in: "Vous êtes connecté."
+      invalid: "E-mail ou mot de passe incorrect."
+    destroy:
+      signed_out: "Vous êtes déconnecté."
+  registrations:
+    new:
+      title: "Inscription"
+    form:
+      password_hint: "6 caractères minimum"
+      new_password: "Nouveau mot de passe"
+      new_password_confirmation: "Confirmer le nouveau mot de passe"
+    edit:
+      title: "Mon compte"
+      leave_blank: "laisser vide pour ne pas changer"
+      challenge_hint: "pour confirmation"
+      submit: "Enregistrer"
+      delete_heading: "Supprimer le compte"
+      delete: "Supprimer mon compte"
+      delete_confirm: "Supprimer votre compte ? Cette action est irréversible."
+    create:
+      welcome: "Bienvenue ! Votre compte a été créé."
+    update:
+      updated: "Votre compte a été mis à jour."
+    destroy:
+      deleted: "Votre compte a été supprimé."
+  passwords:
+    new:
+      title: "Mot de passe oublié"
+      submit: "Envoyer les instructions"
+    edit:
+      title: "Réinitialiser le mot de passe"
+      submit: "Modifier"
+    create:
+      sent: "Si cet e-mail est enregistré, nous avons envoyé les instructions de réinitialisation."
+    update:
+      blank: "Veuillez saisir un nouveau mot de passe."
+      changed: "Votre mot de passe a été modifié. Veuillez vous reconnecter."
+    invalid_token: "Le lien de réinitialisation est invalide ou a expiré."
+  passwords_mailer:
+    reset:
+      subject: "Réinitialisation de votre mot de passe"
+      link: "Réinitialiser mon mot de passe"
+      note: "Ce lien est valable pendant %{period}. Si vous n'êtes pas à l'origine de cette demande, ignorez cet e-mail."

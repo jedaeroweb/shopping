@@ -1,0 +1,158 @@
+es:
+  privacies:
+    show:
+      title: Política de privacidad
+      description: Política de privacidad del sitio web Shopping.
+      effective: 'Fecha de entrada en vigor: 15 de diciembre de 2026'
+      intro:
+      - Jedaeroweb (en adelante, «el Operador») valora la información personal de los usuarios de Shopping (en adelante, «el Servicio») y cumple la legislación aplicable, incluida la Ley de Protección de Información Personal de la República de Corea.
+      - Esta política de privacidad se aplica al sitio web del Servicio.
+      sections:
+      - heading: Artículo 1. Finalidades del tratamiento
+        blocks:
+        - type: p
+          text: 'El Operador trata la información personal con las siguientes finalidades:'
+        - type: ol
+          items:
+          - Registro, inicio de sesión y gestión de usuarios
+          - Tramitación, entrega y cancelación de pedidos
+          - Atención de consultas sobre pedidos
+          - Prevención del uso fraudulento
+          - Mantenimiento de la seguridad del Servicio y respuesta a incidencias
+        - type: p
+          text: El Operador no utiliza la información personal para fines distintos de los indicados.
+      - heading: Artículo 2. Información personal tratada
+        blocks:
+        - type: p
+          text: Puedes ver los productos sin crear una cuenta. El carrito y los pedidos están disponibles tras registrarte.
+        - type: p
+          text: 'Durante el uso del Servicio pueden generarse o recopilarse los siguientes datos:'
+        - type: table
+          head:
+          - Categoría
+          - Datos recopilados
+          - Finalidad
+          rows:
+          - - Datos de la cuenta
+            - Nombre, correo electrónico, contraseña (almacenada cifrada)
+            - Identificación de usuarios e inicio de sesión
+          - - Datos de pedido y envío
+            - Nombre del destinatario, teléfono, código postal, dirección, historial de pedidos
+            - Tramitación y entrega de pedidos
+          - - Datos de acceso
+            - Dirección IP, información del navegador, fecha y hora de acceso, registros de solicitudes
+            - Mantener la sesión iniciada, seguridad y respuesta a incidencias
+        - type: p
+          text: La información generada durante el uso del Servicio se trata para prestar el Servicio y con fines de seguridad.
+      - heading: Artículo 3. Plazo de conservación
+        blocks:
+        - type: p
+          text: El Operador destruye la información personal sin demora una vez alcanzada la finalidad del tratamiento.
+        - type: ol
+          items:
+          - 'Datos de la cuenta: hasta que elimines tu cuenta'
+          - 'Registros de contratos, desistimientos y pagos: 5 años (Ley coreana de protección del consumidor en el comercio electrónico)'
+          - 'Registros de reclamaciones y disputas: 3 años (misma ley)'
+          - 'Registros de acceso: el tiempo necesario para mantener la sesión, la seguridad y la respuesta a incidencias'
+        - type: p
+          text: No obstante, la información que deba conservarse durante un periodo determinado por ley se conservará durante dicho periodo.
+      - heading: Artículo 4. Cesión a terceros
+        blocks:
+        - type: p
+          text: Por regla general, el Operador no cede la información personal de los usuarios a terceros.
+        - type: p
+          text: 'Se exceptúan los siguientes casos:'
+        - type: ol
+          items:
+          - Cuando el usuario haya dado su consentimiento previo
+          - Cuando exista una disposición legal específica
+          - Cuando las autoridades de investigación lo soliciten conforme a los procedimientos y métodos establecidos por la ley
+      - heading: Artículo 5. Encargados del tratamiento y servicios externos
+        blocks:
+        - type: p
+          text: El Operador puede utilizar servicios externos para operar el Servicio.
+        - type: table
+          head:
+          - Proveedor
+          - Finalidad
+          - Datos tratados
+          rows:
+          - - Empresas de transporte
+            - Entrega de productos
+            - Nombre del destinatario, teléfono, dirección
+          - - Proveedores de servidores y alojamiento
+            - Almacenamiento de datos y operación del Servicio
+            - Datos de la cuenta, datos de pedidos, registros de acceso, etc.
+        - type: p
+          text: El tratamiento de la información personal mediante servicios externos se rige por las políticas de cada proveedor y la legislación aplicable.
+      - heading: Artículo 6. Transferencias internacionales
+        blocks:
+        - type: p
+          text: Cuando se utilizan servicios de proveedores extranjeros, los datos personales pueden tratarse o transferirse fuera de la República de Corea.
+        - type: p
+          text: Si dichos servicios se utilizan efectivamente, el Operador informará por separado de los aspectos exigidos por la ley, como el destinatario, el país de destino, los datos transferidos, la finalidad, el momento y el método de la transferencia y el plazo de conservación.
+      - heading: Artículo 7. Procedimiento y método de destrucción
+        blocks:
+        - type: p
+          text: El Operador destruye la información personal cuando vence su plazo de conservación o se alcanza la finalidad del tratamiento.
+        - type: ol
+          items:
+          - 'Archivos electrónicos: se eliminan de forma que no puedan recuperarse'
+          - 'Datos en base de datos: se eliminan de la base de datos'
+          - 'Registros y otros datos: se eliminan una vez transcurrido el plazo de conservación establecido'
+      - heading: Artículo 8. Derechos de los usuarios y forma de ejercerlos
+        blocks:
+        - type: p
+          text: 'Puede ejercer en cualquier momento los siguientes derechos sobre su información personal:'
+        - type: ol
+          items:
+          - Solicitar el acceso a su información personal
+          - Solicitar la rectificación de su información personal
+          - Solicitar la supresión de su información personal
+          - Solicitar la suspensión del tratamiento de su información personal
+        - type: p
+          text: Las solicitudes pueden enviarse al contacto de privacidad indicado más abajo, y el Operador las tramitará conforme a la legislación aplicable.
+      - heading: Artículo 9. Medidas de seguridad
+        blocks:
+        - type: p
+          text: 'El Operador adopta las siguientes medidas para proteger la información personal:'
+        - type: ol
+          items:
+          - Gestión de los permisos de acceso a la información personal
+          - Control de acceso a servidores y bases de datos
+          - Cifrado de las comunicaciones de red (HTTPS)
+          - Gestión de la seguridad frente a accesos y usos anómalos del Servicio
+          - Actualizaciones de seguridad y mantenimiento de los sistemas que tratan información personal
+      - heading: Artículo 10. Cookies y mecanismos de recopilación automática
+        blocks:
+        - type: p
+          text: El sitio web puede utilizar cookies o el almacenamiento local del navegador para prestar el Servicio y mantener su entorno de uso.
+        - type: p
+          text: Las cookies y el almacenamiento local se utilizan para mantener la sesión iniciada y guardar tus preferencias de idioma y tema.
+        - type: p
+          text: Puede rechazar o eliminar las cookies desde la configuración de su navegador. No obstante, algunas funciones del Servicio podrían verse limitadas.
+      - heading: Artículo 11. Protección de la información de menores
+        blocks:
+        - type: p
+          text: El Operador concede gran importancia a la protección de la información personal de los menores.
+        - type: p
+          text: Cuando la ley exija el consentimiento de los padres o tutores, el Operador seguirá los procedimientos establecidos por la legislación aplicable.
+      - heading: Artículo 12. Responsable de privacidad y contacto
+        blocks:
+        - type: p
+          text: Las consultas, reclamaciones y solicitudes de reparación relacionadas con la información personal pueden enviarse al siguiente contacto.
+        - type: contact
+          items:
+          - label: Operador
+            value: Jedaeroweb
+          - label: Servicio
+            value: Shopping
+          - label: Correo de contacto de privacidad
+            kind: email
+      - heading: Artículo 13. Modificaciones de esta política
+        blocks:
+        - type: p
+          text: Esta política de privacidad puede modificarse en función de cambios en la legislación, en el Servicio o en las políticas de operación.
+        - type: p
+          text: Cualquier modificación se anunciará a través del sitio web.
+      translation_note: Esta es una traducción del original en coreano. En caso de discrepancia, prevalece la versión coreana.

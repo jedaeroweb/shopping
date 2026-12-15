@@ -1,0 +1,165 @@
+zh-CN:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "姓名"
+        email_address: "邮箱"
+        password: "密码"
+        password_confirmation: "确认密码"
+        password_challenge: "当前密码"
+      cart_item:
+        quantity: "数量"
+      order:
+        recipient_name: "收件人"
+        phone: "联系电话"
+        postal_code: "邮政编码"
+        address: "地址"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "该商品库存不足或已停止销售。(当前库存：%{stock})"
+        order:
+          empty_cart: "购物车是空的。"
+          not_orderable: "“%{name}”库存不足或已停止销售。"
+          total_changed: "商品价格或购物车已发生变化，请确认金额后重新下单。"
+  order_statuses:
+    pending: "已下单"
+    paid: "已付款"
+    shipped: "配送中"
+    delivered: "已送达"
+    canceled: "已取消"
+  common:
+    rate_limited: "尝试次数过多，请稍后再试。"
+  header:
+    admin: "管理后台"
+    cart: "购物车 (%{quantity})"
+    orders: "我的订单"
+    account: "%{name}"
+    sign_in: "登录"
+    sign_up: "注册"
+    sign_out: "退出登录"
+  footer:
+    privacy: "隐私政策"
+    change_theme: "切换主题"
+    change_language: "选择语言"
+  products:
+    index:
+      title: "全部商品"
+      categories: "商品分类"
+      all: "全部"
+      empty: "暂无商品。"
+    product:
+      sold_out: "售罄"
+    image:
+      none: "暂无图片"
+    show:
+      stock: "库存：%{stock}"
+      add_to_cart: "加入购物车"
+      sign_in_to_buy: "登录后购买"
+      back: "返回列表"
+  cart_items:
+    create:
+      added: "已加入购物车。"
+    update:
+      updated: "数量已更新。"
+    destroy:
+      removed: "已从购物车移除。"
+  carts:
+    show:
+      title: "购物车"
+      empty: "购物车是空的。"
+      browse: "去逛逛"
+      image: "图片"
+      low_stock: "库存不足(剩余 %{stock})"
+      inactive: "已停售"
+      quantity_of: "%{name} 数量"
+      update: "更新"
+      remove: "删除"
+      order: "去下单"
+      fix_items: "请修改无法购买的商品数量或将其删除。"
+  orders:
+    columns:
+      number: "订单号"
+      date: "下单日期"
+      product: "商品"
+      price: "价格"
+      quantity: "数量"
+      subtotal: "小计"
+      amount: "金额"
+      status: "状态"
+    total: "合计 %{amount}"
+    heading: "订单 #%{number}"
+    details:
+      ordered_at: "下单时间 %{time}"
+      shipping: "配送信息"
+    index:
+      title: "我的订单"
+      empty: "暂无订单。"
+      and_more: "%{name} 等另外 %{others} 件"
+    new:
+      title: "确认订单"
+      submit: "提交订单"
+      back_to_cart: "返回购物车"
+    show:
+      cancel: "取消订单"
+      cancel_confirm: "确定要取消订单吗？"
+      back: "返回订单列表"
+    create:
+      placed: "订单已提交。"
+    cancel:
+      canceled: "订单已取消。"
+      not_cancelable: "该订单目前无法取消。"
+  sessions:
+    new:
+      title: "登录"
+      forgot_password: "忘记密码？"
+    create:
+      signed_in: "登录成功。"
+      invalid: "邮箱或密码不正确。"
+    destroy:
+      signed_out: "已退出登录。"
+  registrations:
+    new:
+      title: "注册"
+    form:
+      password_hint: "至少 6 个字符"
+      new_password: "新密码"
+      new_password_confirmation: "确认新密码"
+    edit:
+      title: "我的信息"
+      leave_blank: "不修改请留空"
+      challenge_hint: "用于验证身份"
+      submit: "保存"
+      delete_heading: "注销账户"
+      delete: "注销"
+      delete_confirm: "确定要注销账户吗？此操作无法撤销。"
+    create:
+      welcome: "欢迎！注册成功。"
+    update:
+      updated: "信息已更新。"
+    destroy:
+      deleted: "账户已注销。"
+  passwords:
+    new:
+      title: "找回密码"
+      submit: "发送重置邮件"
+    edit:
+      title: "重置密码"
+      submit: "更改"
+    create:
+      sent: "如果该邮箱已注册，我们已发送密码重置说明。"
+    update:
+      blank: "请输入新密码。"
+      changed: "密码已更改，请重新登录。"
+    invalid_token: "重置链接无效或已过期。"
+  passwords_mailer:
+    reset:
+      subject: "重置密码"
+      link: "重置密码"
+      note: "此链接在%{period}内有效。如非本人操作，请忽略此邮件。"

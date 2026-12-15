@@ -1,0 +1,33 @@
+<% content_for :title, t(".title") %>
+
+<h1><%= t(".title") %></h1>
+
+<% if @orders.empty? %>
+  <p><%= t(".empty") %></p>
+<% else %>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th><%= t("orders.columns.number") %></th>
+          <th><%= t("orders.columns.date") %></th>
+          <th><%= t("orders.columns.product") %></th>
+          <th class="number"><%= t("orders.columns.amount") %></th>
+          <th><%= t("orders.columns.status") %></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @orders.each do |order| %>
+          <% items = order.order_items.to_a %>
+          <tr>
+            <td><%= link_to "##{order.id}", order %></td>
+            <td><%= l order.created_at.to_date %></td>
+            <td><%= items.many? ? t(".and_more", name: items.first.product_name, others: items.size - 1) : items.first.product_name %></td>
+            <td class="number"><%= number_to_currency(order.total_price) %></td>
+            <td><%= t("order_statuses.#{order.status}") %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+<% end %>

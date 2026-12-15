@@ -1,0 +1,17 @@
+<% content_for :title, t(".title") %>
+
+<h1><%= t(".title") %></h1>
+
+<%= form_with url: session_path do |f| %>
+  <div class="field">
+    <p><%= f.label :email_address, User.human_attribute_name(:email_address) %></p>
+    <p><%= f.email_field :email_address, required: true, autofocus: true, autocomplete: "username" %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :password, User.human_attribute_name(:password) %></p>
+    <p><%= f.password_field :password, required: true, autocomplete: "current-password", maxlength: 72 %></p>
+  </div>
+  <%= f.submit t("header.sign_in") %>
+<% end %>
+
+<p><%= link_to t("header.sign_up"), new_registration_path %> · <%= link_to t(".forgot_password"), new_password_path %></p>

@@ -1,0 +1,45 @@
+<% languages = Localization::LANGUAGES %>
+<% current = languages.find { |language| language.code == I18n.locale.to_s } %>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-controls">
+      <button type="button" class="footer-control theme-toggle" data-controller="theme" data-action="theme#toggle" aria-label="<%= t("footer.change_theme") %>">
+        <%= render "shared/icons/sun" %>
+        <%= render "shared/icons/moon" %>
+      </button>
+
+      <%# 관리자 화면은 한국어로만 제공한다 %>
+      <% unless controller_path.start_with?("admin/") %>
+        <div class="language-switcher" data-controller="dropdown"
+             data-action="pointerdown@document->dropdown#closeOutside keydown.esc->dropdown#close turbo:before-cache@document->dropdown#close">
+          <button type="button" class="footer-control" data-dropdown-target="button" data-action="dropdown#toggle"
+                  aria-haspopup="true" aria-expanded="false" title="<%= t("footer.change_language") %>">
+            <%= render "shared/icons/languages" %>
+            <%= image_tag "flags/#{current.flag}.svg", alt: "", class: "flag" %>
+            <%= current.label %>
+          </button>
+
+          <%= form_with url: locale_path, method: :patch, class: "language-menu", html: { hidden: true }, data: { dropdown_target: "menu", turbo: false } do %>
+            <% languages.each do |language| %>
+              <%= button_tag name: "code", value: language.code, lang: language.code, aria: { current: (true if language == current) } do %>
+                <%= image_tag "flags/#{language.flag}.svg", alt: "", class: "flag" %>
+                <%= language.label %>
+                <%= render "shared/icons/check" if language == current %>
+              <% end %>
+            <% end %>
+          <% end %>
+        </div>
+      <% end %>
+    </div>
+
+    <div class="footer-info">
+      <%= link_to t("footer.privacy"), privacy_path %>
+      <address>
+        <a href="https://www.jedaeroweb.co.kr" target="_blank" rel="noopener noreferrer">Jedaeroweb</a>
+        <span class="separator">|</span>
+        Copyleft © 2020 Jedaeroweb. All wrongs reserved.
+      </address>
+    </div>
+  </div>
+</footer>

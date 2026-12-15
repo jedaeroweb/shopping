@@ -1,0 +1,19 @@
+# 관리자 화면은 한국어로만 제공한다
+ko:
+  activerecord:
+    models:
+      product: 상품
+      product_category: 상품 카테고리
+    attributes:
+      product:
+        product_category: 카테고리
+        name: 상품명
+        description: 설명
+        price: 가격
+        stock: 재고
+        active: 판매 여부
+        image: 이미지
+      product_category:
+        name: 카테고리명
+        position: 정렬 순서
+        products: 상품

@@ -1,0 +1,28 @@
+<% content_for :title, "카테고리 관리" %>
+
+<div class="admin-heading">
+  <h1>카테고리 관리</h1>
+  <%= link_to "카테고리 등록", new_admin_product_category_path, class: "button" %>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th class="number">정렬 순서</th><th>카테고리명</th><th>관리</th></tr>
+    </thead>
+    <tbody>
+      <% @product_categories.each do |category| %>
+        <tr>
+          <td class="number"><%= category.position %></td>
+          <td><%= category.name %></td>
+          <td class="row-actions">
+            <%= link_to "수정", edit_admin_product_category_path(category) %>
+            <%= button_to "삭제", admin_product_category_path(category), method: :delete,
+                  form: { data: { turbo_confirm: "'#{category.name}' 카테고리를 삭제할까요?" } } %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
+<% if @product_categories.empty? %><p>등록된 카테고리가 없습니다.</p><% end %>

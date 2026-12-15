@@ -1,0 +1,19 @@
+shirt:
+  product_category: clothes
+  name: 티셔츠
+  description: 기본 티셔츠
+  price: 19900
+  stock: 10
+
+keyboard:
+  product_category: electronics
+  name: 키보드
+  price: 129000
+  stock: 0
+
+hidden:
+  product_category: clothes
+  name: 판매중지 상품
+  price: 1000
+  stock: 1
+  active: false

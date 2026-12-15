@@ -1,0 +1,158 @@
+de:
+  privacies:
+    show:
+      title: Datenschutzerklärung
+      description: Datenschutzerklärung der Website Shopping.
+      effective: 'Gültig ab: 15. Dezember 2026'
+      intro:
+      - Jedaeroweb (nachfolgend „Betreiber“) legt großen Wert auf die personenbezogenen Daten der Nutzer von Shopping (nachfolgend „Dienst“) und hält die geltenden Gesetze ein, insbesondere das koreanische Gesetz zum Schutz personenbezogener Daten (Personal Information Protection Act).
+      - Diese Datenschutzerklärung gilt für die Website des Dienstes.
+      sections:
+      - heading: Artikel 1. Zwecke der Verarbeitung
+        blocks:
+        - type: p
+          text: 'Der Betreiber verarbeitet personenbezogene Daten zu folgenden Zwecken:'
+        - type: ol
+          items:
+          - Registrierung, Anmeldung und Mitgliederverwaltung
+          - Bearbeitung, Lieferung und Stornierung von Bestellungen
+          - Beantwortung von Anfragen zu Bestellungen
+          - Verhinderung missbräuchlicher Nutzung
+          - Aufrechterhaltung der Sicherheit des Dienstes und Störungsbehebung
+        - type: p
+          text: Der Betreiber verwendet personenbezogene Daten nicht für andere als die oben genannten Zwecke.
+      - heading: Artikel 2. Verarbeitete personenbezogene Daten
+        blocks:
+        - type: p
+          text: Produkte können ohne Konto angesehen werden. Warenkorb und Bestellungen sind nach der Registrierung verfügbar.
+        - type: p
+          text: 'Bei der Nutzung des Dienstes können folgende Daten entstehen oder erhoben werden:'
+        - type: table
+          head:
+          - Kategorie
+          - Erhobene Daten
+          - Zweck
+          rows:
+          - - Kontodaten
+            - Name, E-Mail-Adresse, Passwort (verschlüsselt gespeichert)
+            - Identifizierung der Mitglieder und Anmeldung
+          - - Bestell- und Lieferdaten
+            - Name des Empfängers, Telefonnummer, Postleitzahl, Adresse, Bestellverlauf
+            - Bearbeitung und Lieferung von Bestellungen
+          - - Zugriffsdaten
+            - IP-Adresse, Browserinformationen, Zugriffszeit, Anfrageprotokolle
+            - Aufrechterhaltung der Anmeldung, Sicherheit und Störungsbehebung
+        - type: p
+          text: Die bei der Nutzung des Dienstes entstehenden Daten werden zur Bereitstellung des Dienstes und zu Sicherheitszwecken verarbeitet.
+      - heading: Artikel 3. Speicherdauer
+        blocks:
+        - type: p
+          text: Der Betreiber löscht personenbezogene Daten unverzüglich, sobald der Zweck der Verarbeitung erreicht ist.
+        - type: ol
+          items:
+          - 'Kontodaten: bis zur Löschung des Kontos'
+          - 'Aufzeichnungen über Verträge, Widerrufe und Zahlungen: 5 Jahre (koreanisches Gesetz über den Verbraucherschutz im elektronischen Handel)'
+          - 'Aufzeichnungen über Beschwerden und Streitfälle: 3 Jahre (dasselbe Gesetz)'
+          - 'Zugriffsprotokolle: solange für Anmeldung, Sicherheit und Störungsbehebung erforderlich'
+        - type: p
+          text: Daten, die aufgrund gesetzlicher Vorschriften für einen bestimmten Zeitraum aufbewahrt werden müssen, werden für die dort festgelegte Dauer gespeichert.
+      - heading: Artikel 4. Weitergabe an Dritte
+        blocks:
+        - type: p
+          text: Der Betreiber gibt personenbezogene Daten der Nutzer grundsätzlich nicht an Dritte weiter.
+        - type: p
+          text: 'Ausgenommen sind folgende Fälle:'
+        - type: ol
+          items:
+          - Der Nutzer hat vorher eingewilligt
+          - Eine besondere gesetzliche Vorschrift sieht dies vor
+          - Ermittlungsbehörden fordern die Daten nach den gesetzlich vorgeschriebenen Verfahren und Methoden an
+      - heading: Artikel 5. Auftragsverarbeitung und Nutzung externer Dienste
+        blocks:
+        - type: p
+          text: Der Betreiber kann für den Betrieb des Dienstes externe Dienste nutzen.
+        - type: table
+          head:
+          - Anbieter
+          - Zweck
+          - Verarbeitete Daten
+          rows:
+          - - Versandunternehmen
+            - Lieferung der Produkte
+            - Name des Empfängers, Telefonnummer, Adresse
+          - - Server- und Hosting-Anbieter
+            - Datenspeicherung und Betrieb des Dienstes
+            - Kontodaten, Bestelldaten, Zugriffsprotokolle usw.
+        - type: p
+          text: Die Verarbeitung personenbezogener Daten durch externe Dienste richtet sich nach den Richtlinien des jeweiligen Anbieters und den geltenden Gesetzen.
+      - heading: Artikel 6. Übermittlung ins Ausland
+        blocks:
+        - type: p
+          text: Bei Nutzung von Diensten ausländischer Anbieter können personenbezogene Daten außerhalb der Republik Korea verarbeitet oder dorthin übermittelt werden.
+        - type: p
+          text: Werden solche Dienste tatsächlich genutzt, informiert der Betreiber gesondert über die gesetzlich vorgeschriebenen Angaben, etwa Empfänger, Zielland, übermittelte Daten, Zweck, Zeitpunkt und Art der Übermittlung sowie Speicherdauer.
+      - heading: Artikel 7. Verfahren und Methoden der Löschung
+        blocks:
+        - type: p
+          text: Der Betreiber löscht personenbezogene Daten, wenn die Speicherdauer abgelaufen oder der Zweck der Verarbeitung erreicht ist.
+        - type: ol
+          items:
+          - 'Elektronische Dateien: Löschung auf eine Weise, die keine Wiederherstellung zulässt'
+          - 'Datenbankeinträge: Entfernung der betreffenden Daten aus der Datenbank'
+          - 'Protokolle und sonstige Aufzeichnungen: Löschung nach Ablauf der festgelegten Speicherdauer'
+      - heading: Artikel 8. Rechte der Nutzer und deren Ausübung
+        blocks:
+        - type: p
+          text: 'Sie können jederzeit folgende Rechte in Bezug auf Ihre personenbezogenen Daten ausüben:'
+        - type: ol
+          items:
+          - Auskunft über Ihre personenbezogenen Daten
+          - Berichtigung Ihrer personenbezogenen Daten
+          - Löschung Ihrer personenbezogenen Daten
+          - Einschränkung der Verarbeitung Ihrer personenbezogenen Daten
+        - type: p
+          text: Anfragen können über die unten genannte Datenschutz-Kontaktstelle gestellt werden; der Betreiber bearbeitet sie gemäß den geltenden Gesetzen.
+      - heading: Artikel 9. Sicherheitsmaßnahmen
+        blocks:
+        - type: p
+          text: 'Der Betreiber trifft folgende Maßnahmen, um personenbezogene Daten sicher zu verwalten:'
+        - type: ol
+          items:
+          - Verwaltung der Zugriffsrechte auf personenbezogene Daten
+          - Zugriffskontrolle für Server und Datenbanken
+          - Verschlüsselung der Netzwerkkommunikation (HTTPS)
+          - Sicherheitsmanagement gegen unbefugte Zugriffe und missbräuchliche Nutzung
+          - Sicherheitsupdates und Wartung der Systeme, die personenbezogene Daten verarbeiten
+      - heading: Artikel 10. Cookies und automatische Datenerfassung
+        blocks:
+        - type: p
+          text: Die Website kann Cookies oder den lokalen Speicher des Browsers verwenden, um den Dienst bereitzustellen und Ihre Nutzungsumgebung zu erhalten.
+        - type: p
+          text: Cookies und lokaler Speicher werden verwendet, um Sie angemeldet zu halten und Ihre Sprach- und Designeinstellungen zu speichern.
+        - type: p
+          text: Sie können Cookies über die Einstellungen Ihres Browsers ablehnen oder löschen. Dadurch können jedoch einige Funktionen des Dienstes eingeschränkt sein.
+      - heading: Artikel 11. Schutz der Daten von Kindern
+        blocks:
+        - type: p
+          text: Der Betreiber legt großen Wert auf den Schutz personenbezogener Daten von Kindern.
+        - type: p
+          text: Ist nach dem Gesetz die Einwilligung eines Erziehungsberechtigten erforderlich, verfährt der Betreiber nach den gesetzlich vorgeschriebenen Verfahren.
+      - heading: Artikel 12. Datenschutzverantwortlicher und Kontakt
+        blocks:
+        - type: p
+          text: Anfragen, Beschwerden und Anträge auf Abhilfe im Zusammenhang mit personenbezogenen Daten können an die folgende Kontaktstelle gerichtet werden.
+        - type: contact
+          items:
+          - label: Betreiber
+            value: Jedaeroweb
+          - label: Dienst
+            value: Shopping
+          - label: Datenschutz-Kontakt (E-Mail)
+            kind: email
+      - heading: Artikel 13. Änderungen dieser Datenschutzerklärung
+        blocks:
+        - type: p
+          text: Diese Datenschutzerklärung kann aufgrund von Änderungen der Gesetze, des Dienstes oder der Betriebsrichtlinien angepasst werden.
+        - type: p
+          text: Änderungen werden auf der Website bekannt gegeben.
+      translation_note: Dies ist eine Übersetzung des koreanischen Originals. Bei Abweichungen ist die koreanische Fassung maßgeblich.

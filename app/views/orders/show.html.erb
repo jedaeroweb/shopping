@@ -1,0 +1,9 @@
+<% content_for :title, t("orders.heading", number: @order.id) %>
+
+<h1><%= t("orders.heading", number: @order.id) %></h1>
+<%= render "orders/details", order: @order %>
+
+<% if @order.pending? %>
+  <%= button_to t(".cancel"), cancel_order_path(@order), method: :patch, form: { data: { turbo_confirm: t(".cancel_confirm") } } %>
+<% end %>
+<p><%= link_to t(".back"), orders_path %></p>

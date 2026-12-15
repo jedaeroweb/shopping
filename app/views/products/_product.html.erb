@@ -1,0 +1,7 @@
+<%= link_to product, class: "product-card" do %>
+  <%= render "products/image", product: product, variant: :card %>
+  <small><%= product.product_category.name %></small>
+  <strong><%= product.name %></strong>
+  <span><%= number_to_currency(product.price) %></span>
+  <% if product.sold_out? %><em class="sold-out"><%= t(".sold_out") %></em><% end %>
+<% end %>

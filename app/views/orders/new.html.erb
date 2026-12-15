@@ -1,0 +1,35 @@
+<% content_for :title, t(".title") %>
+
+<h1><%= t(".title") %></h1>
+
+<ul>
+  <% @cart_items.each do |item| %>
+    <li><%= item.product.name %> × <%= item.quantity %> — <%= number_to_currency(item.subtotal) %></li>
+  <% end %>
+</ul>
+<p class="total"><%= t("orders.total", amount: number_to_currency(@total)) %></p>
+
+<%= form_with model: @order do |f| %>
+  <%= render "shared/errors", record: @order %>
+  <%= hidden_field_tag :expected_total, @total, id: nil %>
+
+  <div class="field">
+    <p><%= f.label :recipient_name %></p>
+    <p><%= f.text_field :recipient_name, required: true, autocomplete: "name" %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :phone %></p>
+    <p><%= f.telephone_field :phone, required: true, autocomplete: "tel", placeholder: "010-0000-0000" %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :postal_code %></p>
+    <p><%= f.text_field :postal_code, required: true, inputmode: "numeric", maxlength: 5, autocomplete: "postal-code" %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :address %></p>
+    <p><%= f.text_field :address, required: true, autocomplete: "street-address" %></p>
+  </div>
+
+  <%= f.submit t(".submit") %>
+  <%= link_to t(".back_to_cart"), cart_path %>
+<% end %>

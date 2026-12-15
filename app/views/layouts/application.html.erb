@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="<%= I18n.locale %>">
+  <head>
+    <title><%= content_for(:title) || "Shopping" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# 화면이 그려지기 전에 테마를 적용해 깜빡임을 막는다 %>
+    <%= javascript_tag nonce: true do %>
+      (() => {
+        const media = matchMedia("(prefers-color-scheme: dark)")
+        const apply = () => {
+          const theme = localStorage.getItem("theme")
+          document.documentElement.classList.toggle("dark", theme ? theme === "dark" : media.matches)
+        }
+        apply()
+        media.addEventListener("change", apply)
+      })()
+    <% end %>
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <%= link_to "Shopping", root_path, class: "logo" %>
+        <nav>
+          <% if authenticated? %>
+            <% if Current.user.admin? %><%= link_to t("header.admin"), admin_root_path %><% end %>
+            <%= link_to t("header.cart", quantity: Current.user.cart_items.sum(:quantity)), cart_path %>
+            <%= link_to t("header.orders"), orders_path %>
+            <%= link_to t("header.account", name: Current.user.name_was), edit_registration_path %>
+            <%= button_to t("header.sign_out"), session_path, method: :delete %>
+          <% else %>
+            <%= link_to t("header.sign_in"), new_session_path %>
+            <%= link_to t("header.sign_up"), new_registration_path %>
+          <% end %>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <% if notice %><p class="flash notice" role="status"><%= notice %></p><% end %>
+      <% if alert %><p class="flash alert" role="alert"><%= alert %></p><% end %>
+
+      <%= yield :subnav %>
+      <%= yield %>
+    </main>
+
+    <%= render "shared/footer" %>
+  </body>
+</html>

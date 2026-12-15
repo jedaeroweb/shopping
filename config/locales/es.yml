@@ -1,0 +1,165 @@
+es:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "Nombre"
+        email_address: "Correo electrónico"
+        password: "Contraseña"
+        password_confirmation: "Confirmar contraseña"
+        password_challenge: "Contraseña actual"
+      cart_item:
+        quantity: "Cantidad"
+      order:
+        recipient_name: "Destinatario"
+        phone: "Teléfono"
+        postal_code: "Código postal"
+        address: "Dirección"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "Este producto no tiene existencias suficientes o ya no está a la venta. (Existencias: %{stock})"
+        order:
+          empty_cart: "Tu carrito está vacío."
+          not_orderable: "«%{name}» no tiene existencias suficientes o ya no está a la venta."
+          total_changed: "Los precios o tu carrito han cambiado. Revisa el total y vuelve a hacer el pedido."
+  order_statuses:
+    pending: "Pedido recibido"
+    paid: "Pagado"
+    shipped: "Enviado"
+    delivered: "Entregado"
+    canceled: "Cancelado"
+  common:
+    rate_limited: "Demasiados intentos. Inténtalo de nuevo más tarde."
+  header:
+    admin: "Administración"
+    cart: "Carrito (%{quantity})"
+    orders: "Pedidos"
+    account: "%{name}"
+    sign_in: "Iniciar sesión"
+    sign_up: "Registrarse"
+    sign_out: "Cerrar sesión"
+  footer:
+    privacy: "Política de privacidad"
+    change_theme: "Cambiar tema"
+    change_language: "Seleccionar idioma"
+  products:
+    index:
+      title: "Todos los productos"
+      categories: "Categorías de productos"
+      all: "Todos"
+      empty: "No hay productos."
+    product:
+      sold_out: "Agotado"
+    image:
+      none: "Sin imagen"
+    show:
+      stock: "Existencias: %{stock}"
+      add_to_cart: "Añadir al carrito"
+      sign_in_to_buy: "Inicia sesión para comprar"
+      back: "Volver a la lista"
+  cart_items:
+    create:
+      added: "Añadido al carrito."
+    update:
+      updated: "Cantidad actualizada."
+    destroy:
+      removed: "Eliminado del carrito."
+  carts:
+    show:
+      title: "Carrito"
+      empty: "Tu carrito está vacío."
+      browse: "Ver productos"
+      image: "Imagen"
+      low_stock: "Existencias insuficientes (quedan: %{stock})"
+      inactive: "Ya no está a la venta"
+      quantity_of: "Cantidad de %{name}"
+      update: "Actualizar"
+      remove: "Eliminar"
+      order: "Hacer pedido"
+      fix_items: "Cambia la cantidad de los artículos no disponibles o elimínalos."
+  orders:
+    columns:
+      number: "N.º de pedido"
+      date: "Fecha"
+      product: "Producto"
+      price: "Precio"
+      quantity: "Cantidad"
+      subtotal: "Subtotal"
+      amount: "Importe"
+      status: "Estado"
+    total: "Total: %{amount}"
+    heading: "Pedido n.º %{number}"
+    details:
+      ordered_at: "Pedido realizado: %{time}"
+      shipping: "Datos de envío"
+    index:
+      title: "Pedidos"
+      empty: "Aún no tienes pedidos."
+      and_more: "%{name} y %{others} más"
+    new:
+      title: "Hacer pedido"
+      submit: "Realizar pedido"
+      back_to_cart: "Volver al carrito"
+    show:
+      cancel: "Cancelar pedido"
+      cancel_confirm: "¿Cancelar este pedido?"
+      back: "Volver a los pedidos"
+    create:
+      placed: "Tu pedido se ha realizado."
+    cancel:
+      canceled: "Tu pedido ha sido cancelado."
+      not_cancelable: "Este pedido ya no se puede cancelar."
+  sessions:
+    new:
+      title: "Iniciar sesión"
+      forgot_password: "¿Olvidaste tu contraseña?"
+    create:
+      signed_in: "Has iniciado sesión."
+      invalid: "Correo electrónico o contraseña incorrectos."
+    destroy:
+      signed_out: "Has cerrado sesión."
+  registrations:
+    new:
+      title: "Registrarse"
+    form:
+      password_hint: "mínimo 6 caracteres"
+      new_password: "Nueva contraseña"
+      new_password_confirmation: "Confirmar nueva contraseña"
+    edit:
+      title: "Mi cuenta"
+      leave_blank: "déjala en blanco para no cambiarla"
+      challenge_hint: "para confirmar"
+      submit: "Guardar"
+      delete_heading: "Eliminar cuenta"
+      delete: "Eliminar mi cuenta"
+      delete_confirm: "¿Eliminar tu cuenta? Esta acción no se puede deshacer."
+    create:
+      welcome: "¡Bienvenido! Tu cuenta ha sido creada."
+    update:
+      updated: "Tu cuenta ha sido actualizada."
+    destroy:
+      deleted: "Tu cuenta ha sido eliminada."
+  passwords:
+    new:
+      title: "Recuperar contraseña"
+      submit: "Enviar instrucciones"
+    edit:
+      title: "Restablecer contraseña"
+      submit: "Cambiar"
+    create:
+      sent: "Si ese correo está registrado, hemos enviado las instrucciones para restablecer la contraseña."
+    update:
+      blank: "Introduce una nueva contraseña."
+      changed: "Tu contraseña ha sido cambiada. Inicia sesión de nuevo."
+    invalid_token: "El enlace para restablecer no es válido o ha caducado."
+  passwords_mailer:
+    reset:
+      subject: "Restablece tu contraseña"
+      link: "Restablecer mi contraseña"
+      note: "Este enlace es válido durante %{period}. Si no lo solicitaste, ignora este correo."

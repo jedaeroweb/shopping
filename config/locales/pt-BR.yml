@@ -1,0 +1,165 @@
+pt-BR:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "Nome"
+        email_address: "E-mail"
+        password: "Senha"
+        password_confirmation: "Confirmar senha"
+        password_challenge: "Senha atual"
+      cart_item:
+        quantity: "Quantidade"
+      order:
+        recipient_name: "Destinatário"
+        phone: "Telefone"
+        postal_code: "CEP"
+        address: "Endereço"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "Este produto não tem estoque suficiente ou não está mais à venda. (Em estoque: %{stock})"
+        order:
+          empty_cart: "Seu carrinho está vazio."
+          not_orderable: "\"%{name}\" não tem estoque suficiente ou não está mais à venda."
+          total_changed: "Os preços ou seu carrinho mudaram. Confira o total e faça o pedido novamente."
+  order_statuses:
+    pending: "Pedido recebido"
+    paid: "Pago"
+    shipped: "Enviado"
+    delivered: "Entregue"
+    canceled: "Cancelado"
+  common:
+    rate_limited: "Muitas tentativas. Tente novamente mais tarde."
+  header:
+    admin: "Administração"
+    cart: "Carrinho (%{quantity})"
+    orders: "Pedidos"
+    account: "%{name}"
+    sign_in: "Entrar"
+    sign_up: "Cadastrar-se"
+    sign_out: "Sair"
+  footer:
+    privacy: "Política de Privacidade"
+    change_theme: "Mudar tema"
+    change_language: "Selecionar idioma"
+  products:
+    index:
+      title: "Todos os produtos"
+      categories: "Categorias de produtos"
+      all: "Todos"
+      empty: "Nenhum produto."
+    product:
+      sold_out: "Esgotado"
+    image:
+      none: "Sem imagem"
+    show:
+      stock: "Em estoque: %{stock}"
+      add_to_cart: "Adicionar ao carrinho"
+      sign_in_to_buy: "Entre para comprar"
+      back: "Voltar à lista"
+  cart_items:
+    create:
+      added: "Adicionado ao carrinho."
+    update:
+      updated: "Quantidade atualizada."
+    destroy:
+      removed: "Removido do carrinho."
+  carts:
+    show:
+      title: "Carrinho"
+      empty: "Seu carrinho está vazio."
+      browse: "Ver produtos"
+      image: "Imagem"
+      low_stock: "Estoque insuficiente (restam: %{stock})"
+      inactive: "Não está mais à venda"
+      quantity_of: "Quantidade de %{name}"
+      update: "Atualizar"
+      remove: "Remover"
+      order: "Fazer pedido"
+      fix_items: "Altere a quantidade dos itens indisponíveis ou remova-os."
+  orders:
+    columns:
+      number: "N.º do pedido"
+      date: "Data"
+      product: "Produto"
+      price: "Preço"
+      quantity: "Quantidade"
+      subtotal: "Subtotal"
+      amount: "Valor"
+      status: "Status"
+    total: "Total: %{amount}"
+    heading: "Pedido n.º %{number}"
+    details:
+      ordered_at: "Pedido feito em %{time}"
+      shipping: "Dados de entrega"
+    index:
+      title: "Pedidos"
+      empty: "Você ainda não tem pedidos."
+      and_more: "%{name} e mais %{others}"
+    new:
+      title: "Finalizar pedido"
+      submit: "Fazer pedido"
+      back_to_cart: "Voltar ao carrinho"
+    show:
+      cancel: "Cancelar pedido"
+      cancel_confirm: "Cancelar este pedido?"
+      back: "Voltar aos pedidos"
+    create:
+      placed: "Seu pedido foi realizado."
+    cancel:
+      canceled: "Seu pedido foi cancelado."
+      not_cancelable: "Este pedido não pode mais ser cancelado."
+  sessions:
+    new:
+      title: "Entrar"
+      forgot_password: "Esqueceu a senha?"
+    create:
+      signed_in: "Você entrou."
+      invalid: "E-mail ou senha incorretos."
+    destroy:
+      signed_out: "Você saiu."
+  registrations:
+    new:
+      title: "Cadastro"
+    form:
+      password_hint: "mínimo de 6 caracteres"
+      new_password: "Nova senha"
+      new_password_confirmation: "Confirmar nova senha"
+    edit:
+      title: "Minha conta"
+      leave_blank: "deixe em branco para não alterar"
+      challenge_hint: "para confirmação"
+      submit: "Salvar"
+      delete_heading: "Excluir conta"
+      delete: "Excluir minha conta"
+      delete_confirm: "Excluir sua conta? Esta ação não pode ser desfeita."
+    create:
+      welcome: "Boas-vindas! Sua conta foi criada."
+    update:
+      updated: "Sua conta foi atualizada."
+    destroy:
+      deleted: "Sua conta foi excluída."
+  passwords:
+    new:
+      title: "Recuperar senha"
+      submit: "Enviar instruções"
+    edit:
+      title: "Redefinir senha"
+      submit: "Alterar"
+    create:
+      sent: "Se esse e-mail estiver cadastrado, enviamos as instruções de redefinição."
+    update:
+      blank: "Digite uma nova senha."
+      changed: "Sua senha foi alterada. Entre novamente."
+    invalid_token: "O link de redefinição é inválido ou expirou."
+  passwords_mailer:
+    reset:
+      subject: "Redefina sua senha"
+      link: "Redefinir minha senha"
+      note: "Este link é válido por %{period}. Se você não fez esta solicitação, ignore este e-mail."

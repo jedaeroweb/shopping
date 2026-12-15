@@ -1,0 +1,39 @@
+<%= form_with model: [ :admin, product ] do |f| %>
+  <%= render "shared/errors", record: product %>
+  <%= f.hidden_field :lock_version if product.persisted? %>
+
+  <div class="field">
+    <p><%= f.label :product_category_id, Product.human_attribute_name(:product_category) %></p>
+    <p><%= f.collection_select :product_category_id, ProductCategory.ordered, :id, :name, { prompt: "선택하세요" }, required: true %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :name %></p>
+    <p><%= f.text_field :name, required: true %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :description %></p>
+    <p><%= f.text_area :description, rows: 6 %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :price %> (원)</p>
+    <p><%= f.number_field :price, min: 0, step: 1, required: true %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :stock %></p>
+    <p><%= f.number_field :stock, min: 0, step: 1, required: true %></p>
+  </div>
+  <div class="field">
+    <p><%= f.label :image %> (PNG, JPG, WEBP / 최대 5MB)</p>
+    <% if product.image.attached? && product.image.persisted? %>
+      <%= image_tag product.image.variant(:card), alt: "현재 이미지", class: "product-thumb" %>
+      <p><%= f.check_box :remove_image %> <%= f.label :remove_image, "이미지 삭제" %></p>
+    <% end %>
+    <p><%= f.file_field :image, accept: Product::IMAGE_TYPES.join(",") %></p>
+  </div>
+  <div class="field">
+    <%= f.check_box :active %> <%= f.label :active, "판매중" %>
+  </div>
+
+  <%= f.submit "저장" %>
+  <%= link_to "취소", admin_products_path %>
+<% end %>

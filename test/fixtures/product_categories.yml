@@ -1,0 +1,7 @@
+clothes:
+  name: 의류
+  position: 1
+
+electronics:
+  name: 전자기기
+  position: 2

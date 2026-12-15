@@ -1,0 +1,168 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* parcel_sorter_web과 같은 색상 */
+:root {
+  color-scheme: light;
+  --background: #fafaf9;
+  --surface: #fff;
+  --foreground: #292524;
+  --muted: #57534e;
+  --border: #e7e5e4;
+  --control-border: #a8a29e;
+  --hover: #f5f5f4;
+  --accent: #b45309;
+  --button: #292524;
+  --button-text: #fff;
+  --notice: #e6f4ea;
+  --alert: #fdecea;
+  --danger: #b3261e;
+  --footer: #f5f5f4;
+  --footer-control: #fff;
+  --footer-control-border: #d6d3d1;
+  --footer-text: #78716c;
+  --footer-link: #44403c;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #27272a;
+  --surface: #18181b;
+  --foreground: #fff;
+  --muted: #a1a1aa;
+  --border: #3f3f46;
+  --control-border: #71717a;
+  --hover: #3f3f46;
+  --accent: #38bdf8;
+  --button: #f4f4f5;
+  --button-text: #18181b;
+  --notice: #14532d;
+  --alert: #7f1d1d;
+  --danger: #fca5a5;
+  --footer: #18181b;
+  --footer-control: #27272a;
+  --footer-control-border: #3f3f46;
+  --footer-text: #a1a1aa;
+  --footer-link: #fff;
+}
+
+body {
+  display: flex; flex-direction: column; min-height: 100vh;
+  margin: 0; background: var(--background); color: var(--foreground); font-family: system-ui, sans-serif; line-height: 1.6;
+}
+main { flex: 1; width: 100%; }
+a { color: inherit; }
+
+.container { max-width: 1080px; margin: 0 auto; padding: 1rem; }
+
+.site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
+.site-header .container,
+.site-header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.site-header .container { justify-content: space-between; }
+.site-header a { text-decoration: none; }
+.site-header .logo { font-size: 1.25rem; font-weight: 700; }
+
+button, input[type="submit"], .button {
+  padding: 0.4rem 0.9rem; border: 1px solid var(--button); border-radius: 4px;
+  background: var(--button); color: var(--button-text); font: inherit; cursor: pointer;
+}
+
+.flash { padding: 0.75rem 1rem; border-radius: 4px; }
+.flash.notice { background: var(--notice); }
+.flash.alert, #error_explanation { background: var(--alert); }
+#error_explanation { padding: 0.5rem 1rem; border-radius: 4px; }
+#error_explanation h2 { margin: 0; font-size: 1rem; }
+
+.field p { margin: 0.25rem 0; }
+.field { margin-bottom: 1rem; }
+.field input:not([type="checkbox"], [type="hidden"]), .field select, .field textarea {
+  width: 100%; max-width: 360px; padding: 0.5rem;
+  border: 1px solid var(--control-border); border-radius: 4px;
+  background: var(--surface); color: inherit; font: inherit;
+}
+
+.categories { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.categories a { padding: 0.25rem 0.9rem; border: 1px solid var(--control-border); border-radius: 999px; text-decoration: none; }
+.categories a[aria-current] { background: var(--button); color: var(--button-text); }
+
+.products { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.product-card { background: var(--surface); display: flex; flex-direction: column; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; }
+.product-card:hover { border-color: var(--foreground); }
+.product-card small { color: var(--muted); }
+.product-detail .price { font-size: 1.5rem; font-weight: 700; }
+.sold-out { color: var(--danger); font-style: normal; }
+
+.button { text-decoration: none; }
+.admin-heading { display: flex; align-items: center; justify-content: space-between; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+th, td { padding: 0.6rem; border-bottom: 1px solid var(--border); text-align: left; }
+th.number, td.number { text-align: right; }
+.row-actions { display: flex; align-items: center; gap: 0.75rem; }
+.product-image { display: block; max-width: 100%; border-radius: 4px; }
+.product-card .product-image { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.no-image { display: grid; place-items: center; background: var(--hover); color: var(--muted); }
+.product-detail .no-image { height: 240px; }
+td .product-image, .product-thumb { width: 64px; height: 64px; object-fit: cover; }
+td .no-image { font-size: 0.7rem; }
+.inline-form { display: flex; align-items: center; gap: 0.5rem; }
+.inline-form input[type="number"] { width: 5rem; padding: 0.4rem; border: 1px solid var(--control-border); border-radius: 4px;
+  background: var(--surface); color: inherit; font: inherit; }
+.total { font-size: 1.25rem; font-weight: 700; }
+
+.site-footer { background: var(--footer); border-top: 1px solid var(--border); font-size: 0.875rem; }
+.site-footer .container { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding-block: 1.5rem; }
+.footer-controls { display: flex; align-items: center; gap: 0.75rem; }
+.footer-controls svg { flex: none; }
+.footer-control {
+  display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.5rem 1rem;
+  border: 1px solid var(--footer-control-border); border-radius: 999px;
+  background: var(--footer-control); color: var(--foreground); box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+}
+.footer-control:hover, .language-menu button:hover { background: var(--hover); }
+.theme-toggle { justify-content: center; width: 2.75rem; padding: 0; }
+.icon-sun { display: none; color: #facc15; }
+.dark .icon-sun { display: block; }
+.dark .icon-moon { display: none; }
+.language-switcher { position: relative; }
+.language-menu {
+  position: absolute; bottom: 3.25rem; left: 0; z-index: 50; width: 12rem; overflow: hidden;
+  border: 1px solid var(--border); border-radius: 0.75rem;
+  background: var(--footer-control); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 15%);
+}
+.language-menu button {
+  display: flex; align-items: center; gap: 0.5rem; width: 100%; padding: 0.6rem 1rem;
+  border: 0; border-radius: 0; background: none; color: inherit; text-align: left;
+}
+.language-menu .icon-check { margin-left: auto; }
+.flag { width: 1.333em; height: 1em; }
+.footer-info { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; text-align: center; }
+.footer-info address { color: var(--footer-text); font-style: normal; }
+.footer-info a { color: var(--footer-link); font-weight: 600; text-decoration: none; }
+.footer-info a:hover { color: var(--accent); }
+.footer-info .separator { margin: 0 0.5rem; }
+
+@media (min-width: 768px) {
+  .site-footer .container { flex-direction: row; justify-content: space-between; }
+  .footer-info { align-items: flex-end; text-align: right; }
+}
+
+.privacy { max-width: 48rem; margin: 0 auto; }
+.privacy p, .privacy li, .privacy dd { color: var(--muted); }
+.privacy h2 { margin: 2.5rem 0 0.75rem; font-size: 1.125rem; }
+.privacy table { min-width: 32rem; font-size: 0.875rem; white-space: normal; }
+.privacy td { color: var(--muted); }
+.privacy .effective { font-size: 0.875rem; font-weight: 600; }
+.privacy .translation-note { padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 0.5rem; font-size: 0.875rem; }
+.privacy dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.5rem; padding-left: 1rem; border-left: 2px solid var(--border); }
+.privacy dd { margin: 0; }

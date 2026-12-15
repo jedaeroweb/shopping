@@ -1,0 +1,158 @@
+en:
+  privacies:
+    show:
+      title: Privacy Policy
+      description: Privacy Policy for the Shopping website.
+      effective: 'Effective date: December 15, 2026'
+      intro:
+      - Jedaeroweb (the "Operator") values the personal information of users of Shopping (the "Service") and complies with applicable laws, including the Personal Information Protection Act of the Republic of Korea.
+      - This Privacy Policy applies to the Service's website.
+      sections:
+      - heading: Article 1. Purposes of Processing
+        blocks:
+        - type: p
+          text: 'The Operator processes personal information for the following purposes:'
+        - type: ol
+          items:
+          - Account registration, sign-in and member management
+          - Processing, delivering and canceling orders
+          - Responding to order inquiries
+          - Preventing fraudulent use
+          - Maintaining service security and responding to outages
+        - type: p
+          text: The Operator does not use personal information for any purpose other than those listed above.
+      - heading: Article 2. Personal Information Processed
+        blocks:
+        - type: p
+          text: You can browse products without an account. The cart and ordering are available after you sign up.
+        - type: p
+          text: 'The following information may be generated or collected while you use the Service:'
+        - type: table
+          head:
+          - Category
+          - Items
+          - Purpose
+          rows:
+          - - Account data
+            - Name, email address, password (stored encrypted)
+            - Member identification and sign-in
+          - - Order and delivery data
+            - Recipient name, phone number, postal code, address, order history
+            - Order processing and delivery
+          - - Access data
+            - IP address, browser information, access time, request logs
+            - Keeping you signed in, security and outage response
+        - type: p
+          text: Information generated while using the Service is processed for service provision and security purposes.
+      - heading: Article 3. Retention Period
+        blocks:
+        - type: p
+          text: The Operator destroys personal information without delay once the purpose of processing has been achieved.
+        - type: ol
+          items:
+          - 'Account data: until you delete your account'
+          - 'Records of contracts, withdrawals and payments: 5 years (Act on the Consumer Protection in Electronic Commerce of the Republic of Korea)'
+          - 'Records of consumer complaints and disputes: 3 years (same Act)'
+          - 'Access logs: for as long as needed to keep you signed in and for security and outage response'
+        - type: p
+          text: However, information that must be kept for a certain period under applicable laws is retained for the period those laws specify.
+      - heading: Article 4. Provision to Third Parties
+        blocks:
+        - type: p
+          text: As a rule, the Operator does not provide users' personal information to third parties.
+        - type: p
+          text: 'The following cases are exceptions:'
+        - type: ol
+          items:
+          - When the user has given prior consent
+          - When specifically required by law
+          - When requested by investigative authorities in accordance with procedures and methods prescribed by law
+      - heading: Article 5. Outsourcing and Use of External Services
+        blocks:
+        - type: p
+          text: The Operator may use external services to operate the Service.
+        - type: table
+          head:
+          - Provider
+          - Purpose
+          - Information processed
+          rows:
+          - - Delivery companies
+            - Product delivery
+            - Recipient name, phone number, address
+          - - Server and hosting providers
+            - Data storage and service operation
+            - Account data, order data, access logs, etc.
+        - type: p
+          text: Personal information processed through external services is subject to each provider's policies and applicable laws.
+      - heading: Article 6. International Transfers
+        blocks:
+        - type: p
+          text: When services of overseas providers are used, personal information may be processed or transferred outside the Republic of Korea.
+        - type: p
+          text: If such services are actually used, the Operator will separately provide the information required by law, including the recipient, destination country, items transferred, purpose, timing and method of transfer, and retention period.
+      - heading: Article 7. Destruction Procedures and Methods
+        blocks:
+        - type: p
+          text: The Operator destroys personal information when its retention period has expired or the purpose of processing has been achieved.
+        - type: ol
+          items:
+          - 'Electronic files: deleted in a way that cannot be recovered'
+          - 'Database records: the relevant data is removed from the database'
+          - 'Logs and other records: deleted after the set retention period'
+      - heading: Article 8. Your Rights and How to Exercise Them
+        blocks:
+        - type: p
+          text: 'You may exercise the following rights regarding your personal information at any time:'
+        - type: ol
+          items:
+          - Request access to your personal information
+          - Request correction of your personal information
+          - Request deletion of your personal information
+          - Request suspension of processing of your personal information
+        - type: p
+          text: Requests can be submitted through the privacy contact below, and the Operator will handle them in accordance with applicable laws.
+      - heading: Article 9. Security Measures
+        blocks:
+        - type: p
+          text: 'The Operator takes the following measures to keep personal information secure:'
+        - type: ol
+          items:
+          - Managing access rights to personal information
+          - Controlling access to servers and databases
+          - Encrypting network communications (HTTPS)
+          - Security management against abnormal access and use of the Service
+          - Security updates and maintenance of systems handling personal information
+      - heading: Article 10. Cookies and Automatic Collection
+        blocks:
+        - type: p
+          text: The website may use cookies or the browser's local storage to provide the Service and maintain your usage environment.
+        - type: p
+          text: Cookies and local storage are used to keep you signed in and to save your language and theme settings.
+        - type: p
+          text: You can refuse or delete cookies through your web browser settings. However, some features of the Service may be limited.
+      - heading: Article 11. Children's Privacy
+        blocks:
+        - type: p
+          text: The Operator takes the protection of children's personal information seriously.
+        - type: p
+          text: Where parental or guardian consent is required by law, the Operator follows the procedures set out in applicable laws.
+      - heading: Article 12. Privacy Officer and Contact
+        blocks:
+        - type: p
+          text: Inquiries, complaints and requests for remedies regarding personal information can be submitted to the contact below.
+        - type: contact
+          items:
+          - label: Operator
+            value: Jedaeroweb
+          - label: Service
+            value: Shopping
+          - label: Privacy contact email
+            kind: email
+      - heading: Article 13. Changes to This Policy
+        blocks:
+        - type: p
+          text: This Privacy Policy may be revised in response to changes in laws, the Service, or operating policies.
+        - type: p
+          text: Any changes to this Privacy Policy will be announced on the website.
+      translation_note: This is a translation of the Korean original. In case of any discrepancy, the Korean version prevails.

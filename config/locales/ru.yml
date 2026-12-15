@@ -1,0 +1,165 @@
+ru:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "Имя"
+        email_address: "Эл. почта"
+        password: "Пароль"
+        password_confirmation: "Подтверждение пароля"
+        password_challenge: "Текущий пароль"
+      cart_item:
+        quantity: "Количество"
+      order:
+        recipient_name: "Получатель"
+        phone: "Телефон"
+        postal_code: "Почтовый индекс"
+        address: "Адрес"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "Товара недостаточно на складе или он снят с продажи. (В наличии: %{stock})"
+        order:
+          empty_cart: "Корзина пуста."
+          not_orderable: "Товара «%{name}» недостаточно на складе или он снят с продажи."
+          total_changed: "Цены или содержимое корзины изменились. Проверьте сумму и оформите заказ ещё раз."
+  order_statuses:
+    pending: "Заказ принят"
+    paid: "Оплачен"
+    shipped: "Отправлен"
+    delivered: "Доставлен"
+    canceled: "Отменён"
+  common:
+    rate_limited: "Слишком много попыток. Повторите попытку позже."
+  header:
+    admin: "Управление"
+    cart: "Корзина (%{quantity})"
+    orders: "Заказы"
+    account: "%{name}"
+    sign_in: "Войти"
+    sign_up: "Регистрация"
+    sign_out: "Выйти"
+  footer:
+    privacy: "Политика конфиденциальности"
+    change_theme: "Сменить тему"
+    change_language: "Выбрать язык"
+  products:
+    index:
+      title: "Все товары"
+      categories: "Категории товаров"
+      all: "Все"
+      empty: "Товаров пока нет."
+    product:
+      sold_out: "Нет в наличии"
+    image:
+      none: "Нет фото"
+    show:
+      stock: "В наличии: %{stock}"
+      add_to_cart: "В корзину"
+      sign_in_to_buy: "Войдите, чтобы купить"
+      back: "К списку"
+  cart_items:
+    create:
+      added: "Товар добавлен в корзину."
+    update:
+      updated: "Количество изменено."
+    destroy:
+      removed: "Товар удалён из корзины."
+  carts:
+    show:
+      title: "Корзина"
+      empty: "Корзина пуста."
+      browse: "Смотреть товары"
+      image: "Фото"
+      low_stock: "Недостаточно на складе (осталось: %{stock})"
+      inactive: "Снят с продажи"
+      quantity_of: "Количество: %{name}"
+      update: "Изменить"
+      remove: "Удалить"
+      order: "Оформить заказ"
+      fix_items: "Измените количество недоступных товаров или удалите их."
+  orders:
+    columns:
+      number: "№ заказа"
+      date: "Дата"
+      product: "Товар"
+      price: "Цена"
+      quantity: "Кол-во"
+      subtotal: "Сумма"
+      amount: "Сумма"
+      status: "Статус"
+    total: "Итого: %{amount}"
+    heading: "Заказ № %{number}"
+    details:
+      ordered_at: "Дата заказа: %{time}"
+      shipping: "Данные доставки"
+    index:
+      title: "Заказы"
+      empty: "У вас пока нет заказов."
+      and_more: "%{name} и ещё %{others}"
+    new:
+      title: "Оформление заказа"
+      submit: "Оформить заказ"
+      back_to_cart: "Вернуться в корзину"
+    show:
+      cancel: "Отменить заказ"
+      cancel_confirm: "Отменить этот заказ?"
+      back: "К списку заказов"
+    create:
+      placed: "Ваш заказ принят."
+    cancel:
+      canceled: "Ваш заказ отменён."
+      not_cancelable: "Этот заказ уже нельзя отменить."
+  sessions:
+    new:
+      title: "Вход"
+      forgot_password: "Забыли пароль?"
+    create:
+      signed_in: "Вы вошли."
+      invalid: "Неверная эл. почта или пароль."
+    destroy:
+      signed_out: "Вы вышли."
+  registrations:
+    new:
+      title: "Регистрация"
+    form:
+      password_hint: "не менее 6 символов"
+      new_password: "Новый пароль"
+      new_password_confirmation: "Подтвердите новый пароль"
+    edit:
+      title: "Мой профиль"
+      leave_blank: "оставьте пустым, чтобы не менять"
+      challenge_hint: "для подтверждения"
+      submit: "Сохранить"
+      delete_heading: "Удаление аккаунта"
+      delete: "Удалить аккаунт"
+      delete_confirm: "Удалить аккаунт? Это действие необратимо."
+    create:
+      welcome: "Добро пожаловать! Аккаунт создан."
+    update:
+      updated: "Данные обновлены."
+    destroy:
+      deleted: "Аккаунт удалён."
+  passwords:
+    new:
+      title: "Восстановление пароля"
+      submit: "Отправить инструкции"
+    edit:
+      title: "Сброс пароля"
+      submit: "Изменить"
+    create:
+      sent: "Если этот адрес зарегистрирован, мы отправили инструкции по сбросу пароля."
+    update:
+      blank: "Введите новый пароль."
+      changed: "Пароль изменён. Войдите снова."
+    invalid_token: "Ссылка для сброса недействительна или устарела."
+  passwords_mailer:
+    reset:
+      subject: "Сброс пароля"
+      link: "Сбросить пароль"
+      note: "Срок действия ссылки: %{period}. Если вы не запрашивали сброс, проигнорируйте это письмо."

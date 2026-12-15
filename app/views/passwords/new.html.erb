@@ -1,0 +1,11 @@
+<% content_for :title, t(".title") %>
+
+<h1><%= t(".title") %></h1>
+
+<%= form_with url: passwords_path do |f| %>
+  <div class="field">
+    <p><%= f.label :email_address, User.human_attribute_name(:email_address) %></p>
+    <p><%= f.email_field :email_address, required: true, autofocus: true, autocomplete: "username" %></p>
+  </div>
+  <%= f.submit t(".submit") %>
+<% end %>

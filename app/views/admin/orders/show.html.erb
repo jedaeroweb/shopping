@@ -1,0 +1,14 @@
+<% content_for :title, "주문 ##{@order.id}" %>
+
+<h1>주문 #<%= @order.id %></h1>
+<p>주문자: <%= @order.user&.email_address || "탈퇴한 회원" %></p>
+<%= render "orders/details", order: @order %>
+
+<div class="row-actions">
+  <% @order.next_statuses.each do |status| %>
+    <% label = t("order_statuses.#{status}") %>
+    <%= button_to label, admin_order_path(@order), method: :patch, params: { order: { status: status } },
+          form: { data: { turbo_confirm: "'#{label}' 상태로 변경할까요? 되돌릴 수 없습니다." } } %>
+  <% end %>
+</div>
+<p><%= link_to "주문 목록으로", admin_orders_path %></p>

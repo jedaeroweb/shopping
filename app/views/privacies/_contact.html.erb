@@ -1,0 +1,8 @@
+<dl>
+  <% block[:items].each do |item| %>
+    <% value = item[:kind] == "email" ? PrivaciesController::CONTACT_EMAIL : item[:value] %>
+    <% next if value.blank? %>
+    <dt><%= item[:label] %></dt>
+    <dd><%= item[:kind] == "email" ? mail_to(value) : value %></dd>
+  <% end %>
+</dl>

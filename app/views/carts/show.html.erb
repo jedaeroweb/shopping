@@ -1,0 +1,52 @@
+<% content_for :title, t(".title") %>
+
+<h1><%= t(".title") %></h1>
+
+<% if @cart_items.empty? %>
+  <p><%= t(".empty") %></p>
+  <%= link_to t(".browse"), products_path %>
+<% else %>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th><%= t(".image") %></th>
+          <th><%= t("orders.columns.product") %></th>
+          <th class="number"><%= t("orders.columns.price") %></th>
+          <th><%= t("orders.columns.quantity") %></th>
+          <th class="number"><%= t("orders.columns.subtotal") %></th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @cart_items.each do |item| %>
+          <tr>
+            <td><%= render "products/image", product: item.product, variant: :card %></td>
+            <td>
+              <%= link_to_if item.product.active?, item.product.name, item.product %>
+              <% unless item.orderable? %>
+                <br><span class="sold-out"><%= item.product.active? ? t(".low_stock", stock: item.product.stock) : t(".inactive") %></span>
+              <% end %>
+            </td>
+            <td class="number"><%= number_to_currency(item.product.price) %></td>
+            <td>
+              <%= form_with model: item, class: "inline-form" do |f| %>
+                <%= f.number_field :quantity, id: dom_id(item, :quantity), min: 1, max: item.product.stock, required: true, aria: { label: t(".quantity_of", name: item.product.name) } %>
+                <%= f.submit t(".update") %>
+              <% end %>
+            </td>
+            <td class="number"><%= number_to_currency(item.subtotal) %></td>
+            <td><%= button_to t(".remove"), item, method: :delete %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="total"><%= t("orders.total", amount: number_to_currency(@cart_items.sum(&:subtotal))) %></p>
+  <% if @cart_items.all?(&:orderable?) %>
+    <%= link_to t(".order"), new_order_path, class: "button" %>
+  <% else %>
+    <p class="sold-out"><%= t(".fix_items") %></p>
+  <% end %>
+<% end %>

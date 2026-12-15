@@ -1,0 +1,31 @@
+<p><%= t(".ordered_at", time: l(order.created_at, format: :long)) %> · <strong><%= t("order_statuses.#{order.status}") %></strong></p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th><%= t("orders.columns.product") %></th>
+        <th class="number"><%= t("orders.columns.price") %></th>
+        <th class="number"><%= t("orders.columns.quantity") %></th>
+        <th class="number"><%= t("orders.columns.subtotal") %></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% order.order_items.each do |item| %>
+        <tr>
+          <td><%= item.product_name %></td>
+          <td class="number"><%= number_to_currency(item.price) %></td>
+          <td class="number"><%= item.quantity %></td>
+          <td class="number"><%= number_to_currency(item.subtotal) %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
+<p class="total"><%= t("orders.total", amount: number_to_currency(order.total_price)) %></p>
+
+<h2><%= t(".shipping") %></h2>
+<p>
+  <%= order.recipient_name %> (<%= order.phone %>)<br>
+  [<%= order.postal_code %>] <%= order.address %>
+</p>

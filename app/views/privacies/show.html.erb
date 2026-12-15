@@ -1,0 +1,25 @@
+<% content_for :title, t(".title") %>
+
+<article class="privacy">
+  <h1><%= t(".title") %></h1>
+  <p class="effective"><%= t(".effective") %></p>
+
+  <% if t(".translation_note").present? %>
+    <p class="translation-note"><%= t(".translation_note") %></p>
+  <% end %>
+
+  <% t(".intro").each do |text| %>
+    <p><%= text %></p>
+  <% end %>
+
+  <% t(".sections").each do |section| %>
+    <section>
+      <h2><%= section[:heading] %></h2>
+      <% section[:blocks].each do |block| %>
+        <%= render "privacies/#{block[:type]}", block: block %>
+      <% end %>
+    </section>
+  <% end %>
+
+  <p class="effective"><%= t(".effective") %></p>
+</article>

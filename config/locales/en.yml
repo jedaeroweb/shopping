@@ -1,0 +1,165 @@
+en:
+  number:
+    currency:
+      format:
+        unit: "₩"
+        format: "%u%n"
+        precision: 0
+  activerecord:
+    attributes:
+      user:
+        name: "Name"
+        email_address: "Email"
+        password: "Password"
+        password_confirmation: "Confirm password"
+        password_challenge: "Current password"
+      cart_item:
+        quantity: "Quantity"
+      order:
+        recipient_name: "Recipient"
+        phone: "Phone"
+        postal_code: "Postal code"
+        address: "Address"
+    errors:
+      models:
+        cart_item:
+          not_orderable: "This product is out of stock or no longer on sale. (In stock: %{stock})"
+        order:
+          empty_cart: "Your cart is empty."
+          not_orderable: "\"%{name}\" is out of stock or no longer on sale."
+          total_changed: "Prices or your cart have changed. Please check the total and order again."
+  order_statuses:
+    pending: "Order received"
+    paid: "Paid"
+    shipped: "Shipped"
+    delivered: "Delivered"
+    canceled: "Canceled"
+  common:
+    rate_limited: "Too many attempts. Please try again later."
+  header:
+    admin: "Admin"
+    cart: "Cart (%{quantity})"
+    orders: "Orders"
+    account: "%{name}"
+    sign_in: "Sign in"
+    sign_up: "Sign up"
+    sign_out: "Sign out"
+  footer:
+    privacy: "Privacy Policy"
+    change_theme: "Change theme"
+    change_language: "Select language"
+  products:
+    index:
+      title: "All products"
+      categories: "Product categories"
+      all: "All"
+      empty: "No products yet."
+    product:
+      sold_out: "Sold out"
+    image:
+      none: "No image"
+    show:
+      stock: "In stock: %{stock}"
+      add_to_cart: "Add to cart"
+      sign_in_to_buy: "Sign in to buy"
+      back: "Back to list"
+  cart_items:
+    create:
+      added: "Added to your cart."
+    update:
+      updated: "Quantity updated."
+    destroy:
+      removed: "Removed from your cart."
+  carts:
+    show:
+      title: "Cart"
+      empty: "Your cart is empty."
+      browse: "Browse products"
+      image: "Image"
+      low_stock: "Not enough stock (%{stock} left)"
+      inactive: "No longer on sale"
+      quantity_of: "Quantity of %{name}"
+      update: "Update"
+      remove: "Remove"
+      order: "Checkout"
+      fix_items: "Please change the quantity of, or remove, unavailable items."
+  orders:
+    columns:
+      number: "Order no."
+      date: "Date"
+      product: "Product"
+      price: "Price"
+      quantity: "Quantity"
+      subtotal: "Subtotal"
+      amount: "Amount"
+      status: "Status"
+    total: "Total: %{amount}"
+    heading: "Order #%{number}"
+    details:
+      ordered_at: "Ordered on %{time}"
+      shipping: "Shipping details"
+    index:
+      title: "Orders"
+      empty: "You have no orders yet."
+      and_more: "%{name} and %{others} more"
+    new:
+      title: "Checkout"
+      submit: "Place order"
+      back_to_cart: "Back to cart"
+    show:
+      cancel: "Cancel order"
+      cancel_confirm: "Cancel this order?"
+      back: "Back to orders"
+    create:
+      placed: "Your order has been placed."
+    cancel:
+      canceled: "Your order has been canceled."
+      not_cancelable: "This order can no longer be canceled."
+  sessions:
+    new:
+      title: "Sign in"
+      forgot_password: "Forgot your password?"
+    create:
+      signed_in: "Signed in."
+      invalid: "Incorrect email or password."
+    destroy:
+      signed_out: "Signed out."
+  registrations:
+    new:
+      title: "Sign up"
+    form:
+      password_hint: "at least 6 characters"
+      new_password: "New password"
+      new_password_confirmation: "Confirm new password"
+    edit:
+      title: "My account"
+      leave_blank: "leave blank to keep the current one"
+      challenge_hint: "for confirmation"
+      submit: "Save"
+      delete_heading: "Delete account"
+      delete: "Delete my account"
+      delete_confirm: "Delete your account? This cannot be undone."
+    create:
+      welcome: "Welcome! Your account has been created."
+    update:
+      updated: "Your account has been updated."
+    destroy:
+      deleted: "Your account has been deleted."
+  passwords:
+    new:
+      title: "Forgot password"
+      submit: "Send instructions"
+    edit:
+      title: "Reset password"
+      submit: "Change"
+    create:
+      sent: "If that email is registered, we have sent password reset instructions."
+    update:
+      blank: "Please enter a new password."
+      changed: "Your password has been changed. Please sign in again."
+    invalid_token: "The reset link is invalid or has expired."
+  passwords_mailer:
+    reset:
+      subject: "Reset your password"
+      link: "Reset your password"
+      note: "This link is valid for %{period}. If you did not request this, please ignore this email."
