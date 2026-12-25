@@ -19,4 +19,4 @@ append :linked_dirs, "log", "storage", "tmp/pids", "tmp/cache", "tmp/sockets", "
 # Propshaft manifest only: shared/public/assets still holds Sprockets manifests from the old app.
 set :assets_manifests, -> { [ release_path.join("public", fetch(:assets_prefix), ".manifest.json") ] }
 
-set :keep_releases, 3
+set :keep_releases, 1
